@@ -1,0 +1,21 @@
+2026-04-03 17:55:39,743 | INFO | Initializing Binance Testnet Client.
+2026-04-03 17:55:41,567 | INFO | Attempting to place MARKET BUY order for 0.01 BTCUSDT.
+2026-04-03 17:55:43,276 | ERROR | Binance API Error: 401 - Invalid API-key, IP, or permissions for action
+2026-04-03 17:57:15,181 | INFO | Initializing Binance Testnet Client.
+2026-04-03 17:57:16,049 | INFO | Attempting to place MARKET BUY order for 0.01 BTCUSDT.
+2026-04-03 17:57:16,574 | ERROR | Binance API Error: 401 - Invalid API-key, IP, or permissions for action
+2026-04-03 17:59:10,491 | INFO | Initializing Binance Testnet Client.
+2026-04-03 17:59:11,037 | INFO | Attempting to place MARKET BUY order for 0.01 BTCUSDT.
+2026-04-03 17:59:11,659 | ERROR | Binance API Error: 401 - Invalid API-key, IP, or permissions for action
+2026-04-03 18:18:34,410 | INFO | Initializing Binance Testnet Client.
+2026-04-03 18:18:35,035 | INFO | Attempting to place MARKET BUY order for 0.01 BTCUSDT.
+2026-04-03 18:18:35,993 | ERROR | Binance API Error: 401 - Invalid API-key, IP, or permissions for action
+2026-04-03 23:08:12,607 | INFO | Initializing Binance Testnet Client.
+2026-04-03 23:08:13,724 | INFO | Attempting to place MARKET BUY order for 0.01 BTCUSDT.
+2026-04-03 23:08:14,930 | INFO | Order Successful: 13020396210
+2026-04-03 23:08:21,350 | INFO | Initializing Binance Testnet Client.
+2026-04-03 23:08:22,335 | INFO | Attempting to place MARKET BUY order for 0.01 BTCUSDT.
+2026-04-03 23:08:23,354 | INFO | Order Successful: 13020396367
+2026-04-03 23:08:42,977 | INFO | Initializing Binance Testnet Client.
+2026-04-03 23:08:43,940 | INFO | Attempting to place LIMIT SELL order for 0.01 BTCUSDT.
+2026-04-03 23:08:44,965 | INFO | Order Successful: 13020396932
