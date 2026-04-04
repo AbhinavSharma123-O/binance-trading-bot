@@ -19,3 +19,31 @@
 2026-04-03 23:08:42,977 | INFO | Initializing Binance Testnet Client.
 2026-04-03 23:08:43,940 | INFO | Attempting to place LIMIT SELL order for 0.01 BTCUSDT.
 2026-04-03 23:08:44,965 | INFO | Order Successful: 13020396932
+2026-04-03 23:23:28,549 | INFO | Initializing Binance Testnet Client.
+2026-04-03 23:23:52,769 | INFO | Initializing Binance Testnet Client.
+2026-04-03 23:24:33,606 | INFO | Attempting to place MARKET BUY order for 1000.0 BTCUSDT.
+2026-04-03 23:24:34,649 | ERROR | Binance API Error: 400 - Quantity greater than max quantity.
+2026-04-03 23:25:43,512 | INFO | Attempting to place MARKET BUY order for 1000.0 BTCUSDT.
+2026-04-03 23:25:43,686 | ERROR | Binance API Error: 400 - Quantity greater than max quantity.
+2026-04-03 23:27:11,528 | INFO | Attempting to place MARKET BUY order for 0.1 BTCUSDT.
+2026-04-03 23:27:12,156 | INFO | Order Successful: 13020426460
+2026-04-03 23:27:13,783 | INFO | Attempting to place MARKET BUY order for 0.1 BTCUSDT.
+2026-04-03 23:27:13,997 | INFO | Order Successful: 13020426537
+2026-04-03 23:27:17,798 | INFO | Attempting to place MARKET SELL order for 0.1 BTCUSDT.
+2026-04-03 23:27:18,012 | INFO | Order Successful: 13020426682
+2026-04-03 23:27:18,653 | INFO | Attempting to place MARKET SELL order for 0.1 BTCUSDT.
+2026-04-03 23:27:19,214 | INFO | Order Successful: 13020426716
+2026-04-03 23:27:19,218 | INFO | Attempting to place MARKET SELL order for 0.1 BTCUSDT.
+2026-04-03 23:27:19,725 | INFO | Order Successful: 13020426729
+2026-04-03 23:27:21,895 | INFO | Attempting to place MARKET SELL order for 0.1 BTCUSDT.
+2026-04-03 23:27:22,460 | INFO | Order Successful: 13020426802
+2026-04-03 23:27:22,830 | INFO | Attempting to place MARKET SELL order for 0.1 BTCUSDT.
+2026-04-03 23:27:23,061 | INFO | Order Successful: 13020426835
+2026-04-03 23:27:23,065 | INFO | Attempting to place MARKET SELL order for 0.1 BTCUSDT.
+2026-04-03 23:27:23,632 | INFO | Order Successful: 13020426854
+2026-04-03 23:27:23,639 | INFO | Attempting to place MARKET SELL order for 0.1 BTCUSDT.
+2026-04-03 23:27:24,140 | INFO | Order Successful: 13020426871
+2026-04-03 23:27:24,210 | INFO | Attempting to place MARKET SELL order for 0.1 BTCUSDT.
+2026-04-03 23:27:24,699 | INFO | Order Successful: 13020426891
+2026-04-03 23:27:24,704 | INFO | Attempting to place MARKET SELL order for 0.1 BTCUSDT.
+2026-04-03 23:27:25,180 | INFO | Order Successful: 13020426913
